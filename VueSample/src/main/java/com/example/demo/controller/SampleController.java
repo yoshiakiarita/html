@@ -2,7 +2,6 @@ package com.example.demo.controller;
 
 import java.util.List;
 import java.util.Map;
-import java.util.Objects;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -26,7 +25,7 @@ public class SampleController {
 
 		User returnUser = new User();
 
-		if (Objects.nonNull(user)) {
+		if (user.length() > 0) {
 			// SQL組み立て
 			String sql = "select id, name, age from ndb.m_user where name = ?";
 	
