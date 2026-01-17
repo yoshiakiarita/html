@@ -1,0 +1,15 @@
+1.gitから「VueSample」プロジェクトをダウンロード
+   リポジトリ：https://github.com/yoshiakiarita/html
+   ブランチ：develop
+2.powershellを起動
+3.ダウンロードした場所のプロジェクト「VueSample」に移動
+4. npm install -g @vue/cli
+5. vue create vjs
+    ⇒「Default ([Vue 3] babel, eslint)」を選択
+6. cd vjs
+7. npm install axios
+8. 以下のファイルを「vjsに上書きするファイル」フォルダのもので上書き
+    package.json
+    src/App.vue
+9. npm run build
+10. eclipseでアプリを起動する

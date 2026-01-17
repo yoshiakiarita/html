@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Insert title here2</title>
+</head>
+
+<body>
+
+	<h1> <span th:text="${name}">100</span></h1>
+	<p>
+		
+		<p>検索結果: <span th:text="${result}"></span></p>
+		<p>ID: <span th:text="${id}"></span></p>
+		<p>ユーザー名: <span th:text="${username}"></span></p>
+		<p>年齢: <span th:text="${age}"></span></p>
+		
+		<a th:href="@{/hello}">入力ページへ</a>
+	</p>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Insert title here</title>
+</head>
+
+<body>
+	<h1> <span th:text="${name}">100</span></h1>
+	<p>
+
+	<form action="/NextPage" method="post">
+		<label for="username">ユーザー名:</label>
+		<input type="text" id="username" name="username">
+
+
+		<button type="submit">検索</button>
+	</form>
+
+</body>
+
+</html>
